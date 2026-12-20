@@ -1,0 +1,32 @@
+{
+  "config_version": 1,
+  "app_title": "Gilla Game",
+  "ads": {
+    "ads_enabled": true,
+    "banner_enabled": true,
+    "interstitial_enabled": true,
+    "app_open_enabled": true,
+    "interstitial_cooldown_sec": 45,
+    "interstitial_every_n_completions": 1,
+    "app_open_cooldown_sec": 120,
+    "admob_banner_id": "ca-app-pub-3940256099942544/6300978111",
+    "admob_interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+    "admob_app_open_id": "ca-app-pub-3940256099942544/9257395921"
+  },
+  "features": {
+    "video_call_enabled": true,
+    "fake_chat_enabled": true,
+    "puzzle_enabled": true,
+    "memory_enabled": true
+  },
+  "links": {
+    "privacy_policy_url": "https://example.com/gilla-privacy-policy",
+    "rate_us_url": "https://play.google.com/store/apps/details?id=com.gilla.vr"
+  },
+  "maintenance": {
+    "force_update": false,
+    "min_version_code": 1,
+    "update_url": "https://play.google.com/store/apps/details?id=com.gilla.vr",
+    "announcement_banner": ""
+  }
+}
