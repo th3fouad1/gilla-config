@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Gilla Game</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0e1116;
+      --card: #161b22;
+      --border: #2a313c;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #3b82f6;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --border: #d0d7de;
+        --text: #1f2328;
+        --muted: #57606a;
+        --accent: #0969da;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { margin-top: 1.1rem; font-size: 1rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 18px; }
+    code {
+      background: rgba(127, 127, 127, 0.16);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Gilla Game</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 21, 2026<br />
+      <strong>App Name:</strong> Gilla Game<br />
+      <strong>Package Name:</strong> <code>com.gilla.vr</code>
+    </p>
+
+    <p>This Privacy Policy explains how <strong>Gilla Game</strong> handles information when you use the mobile application on Android.</p>
+
+    <h2>1. Simulated Entertainment Notice</h2>
+    <p>All <strong>Video Calls</strong> and <strong>Fake Chats</strong> inside Gilla Game are <strong>100% simulated locally on your device</strong> for entertainment purposes only.</p>
+    <ul>
+      <li>No real phone calls, SMS messages, or online chats are made or sent.</li>
+      <li>Gilla Game does <strong>not</strong> request or access your <strong>camera</strong>, <strong>microphone</strong>, <strong>contacts</strong>, <strong>call log</strong>, <strong>SMS</strong>, <strong>photos/videos</strong>, or <strong>precise GPS location</strong>.</li>
+    </ul>
+
+    <h2>2. Accounts &amp; Login</h2>
+    <p>Gilla Game does <strong>not</strong> require or offer user accounts, registration, or login. We do not directly collect your name, email address, phone number, or password.</p>
+
+    <h2>3. Local Device Storage</h2>
+    <p>The app stores basic preferences and game progress strictly <strong>on your device</strong> (using Android <code>SharedPreferences</code>):</p>
+    <ul>
+      <li>Sound Effects and Haptic Feedback on/off toggles</li>
+      <li>Completed mini-game records and best move counts</li>
+      <li>Cached public remote configuration JSON</li>
+    </ul>
+    <p>You can clear saved game records anytime via <strong>Settings &rarr; Reset Saved Data</strong>, or remove all local app data by uninstalling the app.</p>
+
+    <h2>4. Third-Party Services &amp; Data Collection</h2>
+    <p>Gilla Game uses trusted Google third-party SDKs to display ads, measure aggregate app usage, and keep the app stable. Depending on your device and Google settings, these SDKs may automatically collect and/or share the following data types (all encrypted in transit via HTTPS/TLS):</p>
+
+    <h3>Google AdMob (Advertising)</h3>
+    <ul>
+      <li><strong>Data types:</strong> Approximate location (derived from IP address), App interactions, Diagnostics, and Device or other IDs (such as the Google Advertising ID).</li>
+      <li><strong>Purposes:</strong> Advertising or marketing, Analytics, and Fraud prevention, security, and compliance.</li>
+      <li><strong>Privacy Policy:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+      <li><strong>Ad Choices / Opt-Out:</strong> <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+    </ul>
+
+    <h3>Firebase Analytics (Usage Analytics)</h3>
+    <ul>
+      <li><strong>Data types:</strong> Approximate location, App interactions, Diagnostics, and Device/App instance IDs.</li>
+      <li><strong>Purposes:</strong> Analytics and improving app quality and features.</li>
+      <li><strong>Privacy Policy:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></li>
+    </ul>
+
+    <h3>Firebase Crashlytics (Stability &amp; Crash Reporting)</h3>
+    <ul>
+      <li><strong>Data types:</strong> Crash logs and Diagnostics.</li>
+      <li><strong>Purposes:</strong> App functionality, Analytics, and Fraud prevention, security, and compliance.</li>
+      <li><strong>Privacy Policy:</strong> <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a></li>
+    </ul>
+
+    <h3>Remote Configuration</h3>
+    <p>On launch, Gilla Game fetches a public read-only JSON configuration file over HTTPS to manage feature availability, ad settings, links, and update notices. No personal user data is uploaded in this request.</p>
+
+    <h2>5. Data Security</h2>
+    <p>All network transmissions performed by the app and its integrated Google SDKs are encrypted in transit using industry-standard HTTPS/TLS protocols.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Gilla Game is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data through a third-party service, please contact us using the developer contact details on our Google Play Store listing.</p>
+
+    <h2>7. Your Choices &amp; Controls</h2>
+    <ul>
+      <li><strong>Reset or delete Advertising ID:</strong> Open <strong>Android Settings &rarr; Google &rarr; Ads</strong> (or Privacy &rarr; Ads) on your device to reset or delete your Advertising ID and control ad personalization.</li>
+      <li><strong>Clear local game progress:</strong> Open <strong>Gilla Game &rarr; Settings &rarr; Reset Saved Data</strong>, or clear app storage / uninstall the app.</li>
+    </ul>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated Effective Date.</p>
+
+    <h2>9. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please reach out using the developer support email listed on the <strong>Gilla Game</strong> Google Play Store page.</p>
+  </main>
+</body>
+</html>

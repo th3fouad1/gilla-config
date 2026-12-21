@@ -23,7 +23,7 @@
     "memory_enabled": true
   },
   "links": {
-    "privacy_policy_url": "https://example.com/gilla-privacy-policy",
+    "privacy_policy_url": "https://github.com/th3fouad1/gilla-config/blob/main/privacy-policy.md",
     "rate_us_url": "https://play.google.com/store/apps/details?id=com.gilla.vr"
   },
   "maintenance": {
